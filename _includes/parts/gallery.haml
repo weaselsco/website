@@ -7,26 +7,27 @@
         .section__about--text.grey-text.lighten-3.center
           {% t site.gallery.about-1 %}
 
-  .section__gallery__images
-    .container.l12
-      .row.valign-wrapper
-        .col.l6.m12.s12.wow.fadeIn
-          %img.responsive-img.gall-1{src: "images/fleet/auto08.webp", alt: 'Ciągnik siodłowy z naczepą — flota Weasels', loading: 'lazy', decoding: 'async'}
-        .col.l6.m12.s12.wow.fadeIn
-          .section__about--text.grey-text.lighten-3.center
-            {% t site.gallery.about-2 %}
-      .row.valign-wrapper
-        .col.l6.m12.s12.wow.fadeIn
-          %img.responsive-img.gall-2{src: "images/fleet/auto07.webp", alt: 'Ciężarówka Weasels w trasie międzynarodowej', loading: 'lazy', decoding: 'async'}
-        .col.l6.m12.s12.wow.fadeIn
-          .section__about--text.grey-text.lighten-3.center
-            {% t site.gallery.about-3 %}
-      .row.valign-wrapper
-        .col.l6.m12.s12.wow.fadeIn
-          %img.responsive-img.gall-3{src: "images/fleet/auto001.webp", alt: 'Naczepa niskopodłogowa do transportu ponadgabarytowego', loading: 'lazy', decoding: 'async'}
-        .col.l6.m12.s12.wow.fadeIn
-          .section__about--text.grey-text.lighten-3.center
-            {% t site.gallery.about-4 %}
-            %br
-            %br
-            %a.button.btn.waves-effect.waves-light.btn-large.white.darken-1.z-depth-3.black-text{href: "/gallery"} {% t site.gallery.btn %}
+  .gallery-stack
+    %article.gallery-stack__card.gallery-stack__card--light
+      %figure.gallery-stack__photo
+        %img{src: "/images/fleet/auto08.webp", alt: '{% t site.alt.tractor %}', loading: 'lazy', decoding: 'async'}
+      .gallery-stack__body
+        %span.gallery-stack__num 01
+        %p.gallery-stack__text {% t site.gallery.about-2 %}
+
+    %article.gallery-stack__card.gallery-stack__card--dark
+      %figure.gallery-stack__photo
+        %img{src: "/images/fleet/auto07.webp", alt: '{% t site.alt.international %}', loading: 'lazy', decoding: 'async'}
+      .gallery-stack__body
+        %span.gallery-stack__num 02
+        %p.gallery-stack__text {% t site.gallery.about-3 %}
+
+    %article.gallery-stack__card.gallery-stack__card--accent
+      %figure.gallery-stack__photo
+        %img{src: "/images/fleet/auto001.webp", alt: '{% t site.alt.lowloader %}', loading: 'lazy', decoding: 'async'}
+      .gallery-stack__body
+        %span.gallery-stack__num 03
+        %p.gallery-stack__text {% t site.gallery.about-4 %}
+        %a.gallery-stack__cta{href: "/gallery"}
+          {% t site.gallery.btn %}
+          %i.material-icons{'aria-hidden': 'true'} arrow_forward

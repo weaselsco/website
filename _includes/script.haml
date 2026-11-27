@@ -1,10 +1,10 @@
 %script{:src => "https://code.jquery.com/jquery-2.1.1.min.js"}
-%script{:src => "http://ajax.googleapis.com/ajax/libs/jqueryui/1.8.5/jquery-ui.min.js"}
 %script{:src => "/js/main.js"}
+-# materialize.min.js in this repo is the old v0.97 build; the site needs
+-# v1.0 (the M global), so the full file stays until it is minified.
 %script{:src => "/js/materialize.js"}
 %script{:src => "/js/wow.min.js"}
 %script{:src => "/js/modern.js", :defer => "defer"}
-%script{:src => "https://maps.googleapis.com/maps/api/js?key=AIzaSyC4j2deXH0aObAjySDyFuSYHsULo3M5ud8&callback=initMap"}
 / Google Analytics is loaded conditionally via /js/modern.js after the
 / user accepts cookies (see loadAnalytics() in modern.js).
 / Measurement ID stored as a data attribute for the JS to read.

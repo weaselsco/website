@@ -11,7 +11,7 @@ markdown: kramdown
 permalink: pretty
 languages: ["pl", "en", "de"]
 default_lang: pl
-exclude_from_localizations: ["js/", "images/", "css/"]
+exclude_from_localizations: ["js/", "images/", "css/", "fonts/", "robots.txt", "sitemap.xml"]
 exclude: ["Capfile", "Gemfile", "Gemfile.lock", "config/", "*.bak"]
 
 # Default Open Graph image (relative to /images)
@@ -127,3 +127,6 @@ plugins:
   - jekyll-haml
   - jekyll-sitemap
   - jekyll-multiple-languages-plugin
+
+sass:
+  style: compressed

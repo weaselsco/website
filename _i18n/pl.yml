@@ -3,6 +3,9 @@ site:
     title-suffix: 'Transport krajowy i międzynarodowy'
     description: 'Firma transportowa z Wągrowca. Profesjonalny transport krajowy i międzynarodowy, spedycja, przewozy ponadgabarytowe maszyn rolniczych i budowlanych. 2000+ transportów rocznie, dyspozycyjność 365×24, własna flota.'
     keywords: 'transport, spedycja, transport międzynarodowy, transport krajowy, transport ponadgabarytowy, transport maszyn budowlanych, transport maszyn rolniczych, Wągrowiec, Wielkopolska, Weasels'
+    gallery:
+      title: 'Galeria — flota i transporty'
+      description: 'Zdjęcia floty Weasels Sp. z o.o. — ciągniki siodłowe, naczepy standardowe oraz niskopodłogowe do przewozu maszyn rolniczych i budowlanych. Transport międzynarodowy i krajowy.'
 
   header: Twój partner w transporcie!
   about:
@@ -111,6 +114,12 @@ site:
 
   partners: Nasi partnerzy
 
+  spedpro:
+    eyebrow: Współpracujemy z SpedPro
+    title: Prowadzisz spedycję lub firmę transportową? Poznaj SpedPro
+    lead: Polski system TMS dla branży TSL – zlecenia, trasy, faktury i KSeF w jednym miejscu. Polecamy go przewoźnikom, spedytorom i firmom logistycznym.
+    cta: Dołącz do SpedPro
+
   gallery:
     btn: Zobacz całą galerię
     title: Transport międzynarodowy, maszyn rolniczych i budowlanych
@@ -118,4 +127,15 @@ site:
     about-2: Nasza firma transportowa pragnie dostarczyć pełen wachlarz usług w zakresie drogowego transportu krajowego i międzynarodowego. Usługi transportowe i spedycja to nasza specjalność, a także pasja!
       W naszych działaniach jesteśmy niezawodni, ciesząc się uznaniem oraz zaufaniem Klientów w kraju, jak również za granicą. Stawiamy na jakość!
     about-3: Realizujemy zamówienia zarówno od dużych Przedsiębiorstw, jak i małych Firm. Dla nas liczy się indywidualne podejście do świadczonych usług. Codziennie jesteśmy dla Państwa!
-    about-4: Zdajemy sobie sprawę z wyzwań, jakie niesie transport ciężkiego sprzętu, dlatego każde zlecenie realizujemy z najwyższą starannością i precyzją, zapewniając bezpieczeństwo oraz terminowość dostaw. W zakresie transportu ponadgabarytowego, skupiamy się na przewozie dużych maszyn budowlanych, wojskowych oraz rolniczych. 
+    about-4: Zdajemy sobie sprawę z wyzwań, jakie niesie transport ciężkiego sprzętu, dlatego każde zlecenie realizujemy z najwyższą starannością i precyzją, zapewniając bezpieczeństwo oraz terminowość dostaw. W zakresie transportu ponadgabarytowego, skupiamy się na przewozie dużych maszyn budowlanych, wojskowych oraz rolniczych.
+
+  alt:
+    fleet: 'Flota transportowa Weasels — ciężarówka w trasie'
+    partner: 'Partner biznesowy Weasels'
+    maciej: 'Maciej Łasecki — spedycja Weasels Sp. z o.o.'
+    michal: 'Michał Łasecki — zarząd Weasels Sp. z o.o.'
+    logo: 'Weasels Sp. z o.o. — logo firmy transportowej'
+    services: 'Ciężarówka Weasels w trasie — transport krajowy i międzynarodowy'
+    tractor: 'Ciągnik siodłowy z naczepą — flota Weasels'
+    international: 'Ciężarówka Weasels w trasie międzynarodowej'
+    lowloader: 'Naczepa niskopodłogowa do transportu ponadgabarytowego'

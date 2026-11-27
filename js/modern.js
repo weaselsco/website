@@ -1,5 +1,5 @@
 // Weasels — modern interactions
-// Scroll reveal, animated counters, magnetic buttons, navbar shadow,
+// Scroll reveal, animated counters, navbar shadow,
 // cookie banner / modal, hero parallax.
 
 (function () {
@@ -77,20 +77,6 @@
     }, { threshold: 0.5 });
     $$('.section__about--icon-text').forEach((el) => counterIO.observe(el));
   }
-
-  /* ---------- Magnetic buttons ---------- */
-  const magnets = $$('.btn-magnetic');
-  magnets.forEach((btn) => {
-    btn.addEventListener('mousemove', (ev) => {
-      const r = btn.getBoundingClientRect();
-      const x = ev.clientX - r.left - r.width / 2;
-      const y = ev.clientY - r.top - r.height / 2;
-      btn.style.transform = `translate(${x * 0.18}px, ${y * 0.25}px)`;
-    });
-    btn.addEventListener('mouseleave', () => {
-      btn.style.transform = '';
-    });
-  });
 
   /* ---------- Hero parallax ---------- */
   const heroBg = $('#home .holder-item, #home .holder-item-gallery');
